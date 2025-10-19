@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Soham Patil | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <div class="container nav-container">
+        <h2 class="logo">Soham<span>Patil</span></h2>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Hello, I'm <span class="highlight">Soham Patil</span></h1>
+        <h2 class="typing"></h2>
+        <p>
+          A Computer Engineering student passionate about creating modern web
+          experiences and learning AI.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">See My Work</a>
+          <a href="#" class="btn-outline">Download Resume</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <img
+            src="https://via.placeholder.com/250"
+            alt="Profile"
+            class="about-img"
+          />
+          <div class="about-text">
+            <p>
+              I’m Soham, a Computer Engineering student who enjoys exploring new
+              technologies and solving real-world problems through code.
+            </p>
+            <p>
+              I’ve developed projects like a Restaurant Menu Website, Inventory
+              Management System, and Contact Manager. My aim is to become a
+              Full-Stack Developer and contribute to impactful innovations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-cards">
+          <div class="skill-card">💻 HTML</div>
+          <div class="skill-card">🎨 CSS</div>
+          <div class="skill-card">⚙️ JavaScript</div>
+          <div class="skill-card">🗄️ SQL</div>
+          <div class="skill-card">🌐 React (Basics)</div>
+          <div class="skill-card">☁️ Cloud Concepts</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project" />
+            <div class="card-content">
+              <h3>Hotel Food Ordering Website</h3>
+              <p>
+                Responsive restaurant menu with cart and contact form using
+                Node.js backend.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project" />
+            <div class="card-content">
+              <h3>Inventory Management System</h3>
+              <p>
+                Tracks stock using localStorage with add/edit/delete features.
+              </p>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project" />
+            <div class="card-content">
+              <h3>Contact Management System</h3>
+              <p>Store and manage contacts with search and sort functions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Scroll to Top -->
+    <button id="scrollTopBtn" title="Back to top">⬆️</button>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Soham Patil | Designed for Clone Challenge 💻</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
